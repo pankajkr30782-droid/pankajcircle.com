@@ -1,0 +1,101 @@
+12.04 7:46 PM
+ABC:UTF-8
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pankaj Circle Club</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f3f3f3;
+      color: #333;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #fff;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #4a90e2;
+      font-weight: bold;
+    }
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: #eaf4ff;
+    }
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+    }
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+      background: #fff;
+      margin: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #4a90e2;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Welcome to Pankaj Circle Club</h1>
+  <p>A Social & Community Platform</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#community">Community</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  <h1>Join the Pankaj Community</h1>
+  <p>Connect · Share · Grow Together</p>
+</div>
+
+<section class="section" id="about">
+  <h2>About Us</h2>
+  <p>Pankaj Circle Club एक समुदायिक मंच है जहाँ लोग एक-दूसरे से जुड़ सकते हैं, अनुभव साझा कर सकते हैं और एक सकारात्मक डिजिटल समाज बना सकते हैं।</p>
+</section>
+
+<section class="section" id="community">
+  <h2>Our Community</h2>
+  <p>यहाँ आप दोस्त बना सकते हैं, ग्रुप बना सकते हैं, पोस्ट कर सकते हैं और नए आइडियाज साझा कर सकते हैं।</p>
+</section>
+
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: support@pankajcircle.club</p>
+</section>
+
+<footer>
+  <p>© 2025 PankajCircle.club — All Rights Reserved</p>
+</footer>
+
+</body>
+
